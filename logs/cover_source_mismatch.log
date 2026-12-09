@@ -1,0 +1,29 @@
+2000 covers, 2000 jobs
+  200/2000
+  400/2000
+  600/2000
+  800/2000
+  1000/2000
+  1200/2000
+  1400/2000
+  1600/2000
+  1800/2000
+  2000/2000
+device: mps
+15000 covers, (256, 256), stego sets: ['suniward_0.4']
+[seed 0] initialised from runs/final/suniward04
+[seed 1] initialised from runs/final/suniward04
+[seed 2] initialised from runs/final/suniward04
+
+condition,stego,n_seeds,accuracy_mean,accuracy_std,fpr_mean,fpr_std,auc_mean,auc_std,fpr_c_mean,fpr_c_std,tpr_c_mean,tpr_c_std
+clean,suniward_0.4,3,0.6261,0.0067,0.4439,0.0238,0.7078,0.0109,0.0437,0.0062,0.2387,0.0158
+cross:data_boss,suniward_0.4,3,0.5873,0.0134,0.4613,0.0379,0.6515,0.0161,0.0302,0.0061,0.1340,0.0227
+device: mps
+15000 covers, (256, 256), stego sets: ['suniward_0.4']
+[seed 0] initialised from runs/final/robust
+[seed 1] initialised from runs/final/robust
+[seed 2] initialised from runs/final/robust
+
+condition,stego,n_seeds,accuracy_mean,accuracy_std,fpr_mean,fpr_std,auc_mean,auc_std,fpr_c_mean,fpr_c_std,tpr_c_mean,tpr_c_std
+clean,suniward_0.4,3,0.6084,0.0068,0.5243,0.0692,0.6816,0.0112,0.0481,0.0060,0.2243,0.0114
+cross:data_boss,suniward_0.4,3,0.5778,0.0096,0.4243,0.1203,0.6371,0.0083,0.0383,0.0210,0.1362,0.0330

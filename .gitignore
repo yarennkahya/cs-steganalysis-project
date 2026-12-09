@@ -1,0 +1,38 @@
+# Image data is not redistributed (ALASKA2 / BOSSbase licences)
+alaska_tiff256/
+boss_raw/
+data/
+data_boss/
+demo/data_small/
+demo/images/
+demo/example_*.png
+demo/run_demo/
+demo/baselines_demo.json
+
+# Environment
+.venv/
+__pycache__/
+.DS_Store
+.vscode/
+
+# Local working files (not part of the project deliverable)
+*.log
+!logs/*.log
+*.docx
+*_backup*
+report/*.png
+!report/pipeline_final.png
+!report/fig_payload.png
+!report/fig_fpr.png
+report/build_*.py
+report/report_text*.py
+report/*.json
+demo/VIDEO_REHBERI.md
+demo/*.pdf
+stegproj/README.md
+stegproj/train_hw4.py
+run_all.sh
+run_experiments.sh
+results_baselines.json
+runs/lsb04/
+runs/suniward04/

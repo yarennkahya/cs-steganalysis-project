@@ -1,0 +1,3 @@
+condition,stego,n_seeds,accuracy_mean,accuracy_std,fpr_mean,fpr_std,auc_mean,auc_std,fpr_c_mean,fpr_c_std,tpr_c_mean,tpr_c_std
+clean,suniward_0.4,3,0.6261,0.0067,0.4439,0.0238,0.7078,0.0109,0.0437,0.0062,0.2387,0.0158
+cross:data_boss,suniward_0.4,3,0.5873,0.0134,0.4613,0.0379,0.6515,0.0161,0.0302,0.0061,0.1340,0.0227
